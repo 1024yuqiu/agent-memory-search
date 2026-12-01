@@ -1,0 +1,12 @@
+database = ".memory/index.sqlite3"
+model_dir = "model"
+
+[sources]
+markdown = ["notes"]
+# codex = ["codex-sessions"]
+# claude = ["claude-sessions"]
+# gemini = ["gemini-chats"]
+
+[redaction]
+# Additional Python regular expressions are applied alongside the built-in rules.
+patterns = ['(?i)\bsample-only label\b']

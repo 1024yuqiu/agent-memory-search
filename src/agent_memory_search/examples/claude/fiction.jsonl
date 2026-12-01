@@ -1,0 +1,2 @@
+{"type":"user","timestamp":"2025-03-03T10:00:00Z","message":{"role":"user","content":[{"type":"text","text":"风筝骨架的十字接头松了，怎样加固？"}]}}
+{"type":"assistant","timestamp":"2025-03-03T10:01:00Z","message":{"role":"assistant","content":[{"type":"text","text":"用棉线绕成八字固定竹条交叉处，再涂薄薄一层胶。"}]}}

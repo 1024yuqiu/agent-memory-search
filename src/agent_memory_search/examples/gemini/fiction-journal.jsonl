@@ -1,0 +1,3 @@
+{"sessionId":"cloth-tail","startTime":"2025-03-05T09:00:00Z"}
+{"id":"question","type":"user","content":[{"text":"Would a longer fabric tail help with spirals?"}]}
+{"id":"answer","type":"gemini","content":[{"text":"Add a small strip of cloth and test one change at a time."}]}

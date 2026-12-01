@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.memory/
+*.egg-info/
+build/
+dist/
+model/
+*.onnx
+*.onnx_data
+tokenizer.json
+*.sqlite*
+*.db*
+memory.local.toml
